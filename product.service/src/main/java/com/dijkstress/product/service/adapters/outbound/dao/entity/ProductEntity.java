@@ -1,4 +1,4 @@
-package com.dijkstress.product.service.adapters.outgoing.persistence;
+package com.dijkstress.product.service.adapters.outbound.dao.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
